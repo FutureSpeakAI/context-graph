@@ -1,3 +1,5 @@
+> **This project now lives on in [Agent-Friday](https://github.com/FutureSpeakAI/Agent-Friday), archived 2026-10-11.**
+
 # Context Graph
 
 **Work stream intelligence — cluster context events into work streams, track entities, and generate structured context for AI systems.**
